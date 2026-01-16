@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Carta para mi novia 💖</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            font-family: 'Georgia', serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .carta {
+            background: white;
+            max-width: 600px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            color: #e63946;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #333;
+            text-align: left;
+        }
+
+        .firma {
+            margin-top: 30px;
+            text-align: right;
+            font-style: italic;
+            font-size: 18px;
+        }
+
+        button {
+            margin-top: 20px;
+            background: #e63946;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #c1121f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="carta" id="carta">
+        <h1>Para el amor de mi vida ❤️</h1>
+
+        <p>
+            Amor mío,<br><br>
+
+            Desde que llegaste a mi vida, todo cambió para mejor.
+            Cada sonrisa tuya ilumina mis días, y cada palabra tuya
+            se queda grabada en mi corazón.<br><br>
+
+            Gracias por ser mi apoyo, mi alegría y mi paz.
+            No hay un solo día en el que no agradezca tenerte a mi lado.
+            Prometo cuidarte, respetarte y amarte con todo lo que soy.<br><br>
+
+            Te amo más de lo que las palabras pueden expresar,
+            y quiero seguir escribiendo nuestra historia juntos.
+        </p>
+
+        <div class="firma">
+            Con todo mi amor,<br>
+            <strong>[TU NOMBRE]</strong>
+        </div>
+
+        <button onclick="copiarCarta()">Copiar carta para WhatsApp 📲</button>
+    </div>
+
+    <script>
+        function copiarCarta() {
+            const texto = document.getElementById("carta").innerText;
+            navigator.clipboard.writeText(texto).then(() => {
+                alert("💖 Carta copiada. Ahora puedes pegarla en WhatsApp 💖");
+            });
+        }
+    </script>
+
+</body>
+</html>
